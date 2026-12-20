@@ -2,9 +2,9 @@
 CANDIDATES = [
     "Sorry, I am sick and cannot come to work today.",
     "My immune system unionized overnight and demands a day off.",
-    "I sneezed so hard my soul left my body, saw my inbox, and refused to return.",
+    "I sneezed so hard my soul left my body, saw my inbox, and refused to re-enter.",
 ]
-ENTRY = "Sorry, I can't come in — I sneezed so hard my soul left my body, saw my inbox, and refused to return."
+ENTRY = "Sorry, I can't come in — I sneezed so hard my soul left my body, saw my inbox, and refused to re-enter."
 def main():
     assert 1 <= len(ENTRY) <= 160 and "\n" not in ENTRY and ENTRY.strip()
     import os
