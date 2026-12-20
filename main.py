@@ -4,7 +4,7 @@ CANDIDATES = [
     "My immune system unionized overnight and demands a day off.",
     "I sneezed so hard my soul left my body and refused to return.",
 ]
-ENTRY = CANDIDATES[0]
+ENTRY = "Sorry, I can't come in — I sneezed so hard my soul left my body and refused to return."
 def main():
     assert 1 <= len(ENTRY) <= 160 and "\n" not in ENTRY and ENTRY.strip()
     import os
